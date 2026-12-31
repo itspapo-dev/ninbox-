@@ -1,4 +1,4 @@
-# 🎮 Ninbox
+#  Ninbox
 
 ### Your Nintendo Gaming Library, Unified.
 
@@ -10,7 +10,7 @@ Inspiré par l'expérience utilisateur de Steam Big Picture, Ninbox propose une 
 
 ---
 
-## ✨ Présentation
+##  Présentation
 
 Ninbox a été imaginé pour simplifier l'utilisation de plusieurs émulateurs Nintendo en regroupant leur gestion dans une seule interface.
 
@@ -18,39 +18,39 @@ Plutôt que de devoir ouvrir et configurer individuellement chaque émulateur, l
 
 L'objectif est de proposer une expérience proche d'une véritable plateforme de jeux vidéo.
 
-## 🚀 Fonctionnalités
+##  Fonctionnalités
 
-### 🎨 Interface utilisateur
+###  Interface utilisateur
 - Interface moderne et immersive.
 - Design inspiré de Steam Big Picture.
 - Bibliothèque avec jaquettes et illustrations.
 - Navigation centralisée entre les différentes consoles.
 - Organisation visuelle de sa collection.
 
-### 🎮 Gestion des émulateurs
+###  Gestion des émulateurs
 - Intégration d'émulateurs externes.
 - Lancement des jeux depuis une interface unique.
 - Gestion indépendante des configurations de chaque émulateur.
 - Possibilité d'associer différents émulateurs à leurs plateformes respectives.
 
-### 🖼️ Bibliothèque de jeux
+###  Bibliothèque de jeux
 - Présentation des jeux avec leurs jaquettes.
 - Organisation par console.
 - Intégration envisagée de SteamGridDB pour les illustrations et métadonnées.
 
-### 🏆 Expérience de jeu
+###  Expérience de jeu
 - Intégration envisagée de RetroAchievements.
 - Centralisation de l'expérience de jeu.
 - Gestion des sauvegardes et des états de jeu selon les capacités des émulateurs compatibles.
 
-### ⚙️ Configuration
+###  Configuration
 - Gestion des chemins des émulateurs.
 - Paramètres propres à chaque plateforme.
 - Configuration des fichiers nécessaires aux émulateurs compatibles, notamment firmware et clés lorsque requis.
 
 ---
 
-## 🕹️ Émulateurs ciblés
+##  Émulateurs ciblés
 
 Ninbox est conçu pour pouvoir accueillir différents émulateurs selon les consoles.
 
@@ -90,7 +90,7 @@ Le projet a vocation à s'appuyer sur plusieurs outils et services :
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [x] Première version de l'interface Ninbox.
 - [x] Première version de l'installateur Windows.
@@ -104,7 +104,7 @@ Le projet a vocation à s'appuyer sur plusieurs outils et services :
 
 ---
 
-## ⚖️ Avertissement
+##  Avertissement
 
 Ninbox est un projet indépendant et n'est pas affilié à Nintendo.
 
