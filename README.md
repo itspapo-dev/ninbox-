@@ -1,123 +1,123 @@
-#  Ninbox
+# Ninbox
 
 ### Your Nintendo Gaming Library, Unified.
 
-**Ninbox** est une interface centralisée dédiée à l'univers du jeu vidéo Nintendo. Son objectif est de réunir différents émulateurs au sein d'une expérience unique, moderne et intuitive.
+**Ninbox** is a centralized interface dedicated to the world of Nintendo gaming. Its goal is to bring multiple emulators together into a single, modern, and intuitive experience.
 
-Inspiré par l'expérience utilisateur de Steam Big Picture, Ninbox propose une bibliothèque de jeux organisée, une interface immersive et une gestion simplifiée des émulateurs.
+Inspired by the Steam Big Picture user experience, Ninbox offers an organized game library, an immersive interface, and simplified emulator management.
 
 > One interface. Every Nintendo generation. Your entire library.
 
 ---
 
-##  Présentation
+## Overview
 
-Ninbox a été imaginé pour simplifier l'utilisation de plusieurs émulateurs Nintendo en regroupant leur gestion dans une seule interface.
+Ninbox was designed to simplify the use of multiple Nintendo emulators by bringing their management together in one unified interface.
 
-Plutôt que de devoir ouvrir et configurer individuellement chaque émulateur, l'utilisateur dispose d'un environnement centralisé pour organiser sa collection et accéder à ses jeux.
+Instead of having to open and configure each emulator individually, users can enjoy a centralized environment to organize their collection and access their games.
 
-L'objectif est de proposer une expérience proche d'une véritable plateforme de jeux vidéo.
+The goal is to deliver an experience similar to that of a fully-fledged gaming platform.
 
-##  Fonctionnalités
+## Features
 
-###  Interface utilisateur
-- Interface moderne et immersive.
-- Design inspiré de Steam Big Picture.
-- Bibliothèque avec jaquettes et illustrations.
-- Navigation centralisée entre les différentes consoles.
-- Organisation visuelle de sa collection.
+### User Interface
+- Modern and immersive interface.
+- Design inspired by Steam Big Picture.
+- Game library featuring covers and artwork.
+- Centralized navigation between different consoles.
+- Visual organization of your game collection.
 
-###  Gestion des émulateurs
-- Intégration d'émulateurs externes.
-- Lancement des jeux depuis une interface unique.
-- Gestion indépendante des configurations de chaque émulateur.
-- Possibilité d'associer différents émulateurs à leurs plateformes respectives.
+### Emulator Management
+- Integration of external emulators.
+- Launch games directly from a single interface.
+- Independent configuration management for each emulator.
+- Ability to assign different emulators to their respective platforms.
 
-###  Bibliothèque de jeux
-- Présentation des jeux avec leurs jaquettes.
-- Organisation par console.
-- Intégration envisagée de SteamGridDB pour les illustrations et métadonnées.
+### Game Library
+- Games displayed with their cover artwork.
+- Organization by console.
+- Planned SteamGridDB integration for artwork and metadata.
 
-###  Expérience de jeu
-- Intégration envisagée de RetroAchievements.
-- Centralisation de l'expérience de jeu.
-- Gestion des sauvegardes et des états de jeu selon les capacités des émulateurs compatibles.
+### Gaming Experience
+- Planned RetroAchievements integration.
+- Centralized gaming experience.
+- Save and save-state management, depending on the capabilities of supported emulators.
 
-###  Configuration
-- Gestion des chemins des émulateurs.
-- Paramètres propres à chaque plateforme.
-- Configuration des fichiers nécessaires aux émulateurs compatibles, notamment firmware et clés lorsque requis.
+### Configuration
+- Emulator path management.
+- Platform-specific settings.
+- Configuration of files required by compatible emulators, including firmware and keys when necessary.
 
 ---
 
-##  Émulateurs ciblés
+## Target Emulators
 
-Ninbox est conçu pour pouvoir accueillir différents émulateurs selon les consoles.
+Ninbox is designed to support various emulators across different Nintendo consoles.
 
-| Console | Émulateur envisagé |
+| Console | Planned Emulator |
 |---|---|
 | GameCube | Dolphin |
 | Wii | Dolphin |
 | Nintendo Switch | Eden |
-| Autres consoles Nintendo | Selon compatibilité et disponibilité |
+| Other Nintendo consoles | Depending on compatibility and availability |
 
-La compatibilité dépend des émulateurs installés et de leur configuration.
+Compatibility depends on the emulators installed and their respective configurations.
 
 ---
 
-## 📥 Installation
+## Installation
 
 ### Windows
 
-1. Télécharger l'installateur Ninbox.
-2. Exécuter `Ninbox Setup 1.0.0.exe`.
-3. Suivre les instructions d'installation.
-4. Lancer Ninbox depuis le raccourci créé.
+1. Download the Ninbox installer.
+2. Run `Ninbox Setup 1.0.0.exe`.
+3. Follow the installation instructions.
+4. Launch Ninbox using the newly created shortcut.
 
-**Version actuelle :** `1.0.0`
-
----
-
-## 🛠️ Technologies et intégrations
-
-Le projet a vocation à s'appuyer sur plusieurs outils et services :
-
-- **Dolphin** — Émulation GameCube et Wii.
-- **Eden** — Émulation Nintendo Switch.
-- **SteamGridDB** — Illustrations et jaquettes.
-- **RetroAchievements** — Succès et progression.
-- **Émulateurs externes** — Intégration via leurs exécutables respectifs.
+**Current version:** `1.0.0`
 
 ---
 
-##  Roadmap
+## Technologies & Integrations
 
-- [x] Première version de l'interface Ninbox.
-- [x] Première version de l'installateur Windows.
-- [ ] Finalisation de la bibliothèque de jeux.
-- [ ] Intégration des émulateurs.
-- [ ] Gestion avancée des configurations.
-- [ ] Intégration SteamGridDB.
-- [ ] Intégration RetroAchievements.
-- [ ] Gestion centralisée des sauvegardes.
-- [ ] Ajout de nouveaux émulateurs et plateformes.
+The project aims to build upon several tools and services:
+
+- **Dolphin** — GameCube and Wii emulation.
+- **Eden** — Nintendo Switch emulation.
+- **SteamGridDB** — Game artwork and cover images.
+- **RetroAchievements** — Achievements and gaming progression.
+- **External Emulators** — Integration through their respective executable files.
 
 ---
 
-##  Avertissement
+## Roadmap
 
-Ninbox est un projet indépendant et n'est pas affilié à Nintendo.
-
-Les émulateurs et services tiers mentionnés appartiennent à leurs développeurs respectifs.
-
-Ninbox ne fournit aucun jeu, firmware, clé de chiffrement ou fichier propriétaire Nintendo. Les utilisateurs sont responsables de l'utilisation légale de leurs propres fichiers et de respecter les licences applicables.
+- [x] First version of the Ninbox interface.
+- [x] First version of the Windows installer.
+- [ ] Completion of the game library.
+- [ ] Emulator integration.
+- [ ] Advanced configuration management.
+- [ ] SteamGridDB integration.
+- [ ] RetroAchievements integration.
+- [ ] Centralized save management.
+- [ ] Support for additional emulators and platforms.
 
 ---
 
-## ❤️ À propos
+## Disclaimer
 
-Ninbox est un projet développé avec l'ambition de proposer une expérience unifiée autour de l'émulation Nintendo.
+Ninbox is an independent project and is not affiliated with Nintendo.
 
-L'objectif est simple : rendre la gestion de ses jeux et de ses émulateurs plus accessible, plus élégante et plus agréable.
+All mentioned emulators and third-party services belong to their respective developers.
+
+Ninbox does not provide any games, firmware, encryption keys, or proprietary Nintendo files. Users are responsible for the legal use of their own files and for complying with applicable licenses.
+
+---
+
+## ❤️ About
+
+Ninbox is an independent project developed with the ambition of delivering a unified experience for Nintendo emulation.
+
+The goal is simple: make managing your games and emulators more accessible, more elegant, and more enjoyable.
 
 **Ninbox — Rediscover your Nintendo library.**
